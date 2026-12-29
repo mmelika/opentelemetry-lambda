@@ -37,6 +37,7 @@ require (
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
+	github.com/open-telemetry/opentelemetry-lambda/collector/processor/coldstartprocessor v0.0.0
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/collector/client v1.73.0 // indirect
 	go.opentelemetry.io/collector/component v1.73.0 // indirect
@@ -44,7 +45,7 @@ require (
 	go.opentelemetry.io/collector/config/configoptional v1.73.0 // indirect
 	go.opentelemetry.io/collector/config/configretry v1.73.0 // indirect
 	go.opentelemetry.io/collector/config/configstorage v0.167.0 // indirect
-	go.opentelemetry.io/collector/consumer v1.73.0 // indirect
+	go.opentelemetry.io/collector/consumer v1.73.0
 	go.opentelemetry.io/collector/consumer/consumererror v0.167.0 // indirect
 	go.opentelemetry.io/collector/consumer/consumererror/xconsumererror v0.167.0 // indirect
 	go.opentelemetry.io/collector/consumer/xconsumer v0.167.0 // indirect
@@ -83,3 +84,5 @@ require (
 replace github.com/open-telemetry/opentelemetry-lambda/collector/extension/awslambdaextension => ../../collector/extension/awslambdaextension
 
 replace github.com/open-telemetry/opentelemetry-lambda/collector/confmap/converter/disablequeuedretryconverter => ../../collector/confmap/converter/disablequeuedretryconverter
+
+replace github.com/open-telemetry/opentelemetry-lambda/collector/processor/coldstartprocessor => ../../collector/processor/coldstartprocessor
